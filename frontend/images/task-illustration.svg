@@ -1,0 +1,98 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffb347"></stop>
+      <stop offset="100%" stop-color="#ed5500"></stop>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#382016"></stop>
+      <stop offset="100%" stop-color="#100b08"></stop>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"></feGaussianBlur>
+    </filter>
+  </defs>
+
+  <!-- Orange glowing circle -->
+  <circle cx="300" cy="210" r="165" fill="#ff6900" opacity=".13" filter="url(#glow)"></circle>
+  <circle cx="300" cy="210" r="155" fill="none" stroke="#ff861e" stroke-width="3" opacity=".8"></circle>
+
+  <!-- Laptop screen -->
+  <rect x="145" y="110" width="310" height="225" rx="17" fill="#1a100c" stroke="url(#orange)" stroke-width="7"></rect>
+
+  <rect x="160" y="125" width="280" height="195" rx="9" fill="url(#screen)"></rect>
+
+  <circle cx="300" cy="117" r="3" fill="#ff9b35"></circle>
+
+  <!-- Dashboard -->
+  <text x="185" y="158" fill="#ffffff" font-size="20" font-weight="bold">MY TASKS</text>
+
+  <g fill="url(#orange)">
+    <rect x="185" y="180" width="32" height="32" rx="7"></rect>
+    <rect x="185" y="230" width="32" height="32" rx="7"></rect>
+  </g>
+
+  <g stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M193 195 l7 7 l13 -15"></path>
+    <path d="M193 245 l7 7 l13 -15"></path>
+  </g>
+
+  <g fill="#d58b60">
+    <rect x="230" y="185" width="155" height="9" rx="5"></rect>
+    <rect x="230" y="202" width="105" height="7" rx="4"></rect>
+    <rect x="230" y="235" width="145" height="9" rx="5"></rect>
+    <rect x="230" y="252" width="95" height="7" rx="4"></rect>
+  </g>
+
+  <rect x="185" y="278" width="32" height="25" rx="5" fill="none" stroke="#b77a55" stroke-width="3"></rect>
+  <rect x="230" y="285" width="130" height="8" rx="4" fill="#8b5a40"></rect>
+
+  <!-- Laptop base -->
+  <path d="M130 337 H470 L505 355 H95 Z" fill="url(#orange)"></path>
+  <path d="M235 340 H365 L350 349 H250 Z" fill="#5c2c16"></path>
+
+  <!-- Calendar -->
+  <rect x="390" y="50" width="125" height="105" rx="14" fill="#28150d" stroke="#ff8a22" stroke-width="4"></rect>
+  <rect x="390" y="50" width="125" height="25" rx="10" fill="url(#orange)"></rect>
+  <g fill="#ffb36b">
+    <circle cx="418" cy="96" r="8"></circle>
+    <circle cx="452" cy="96" r="8"></circle>
+    <circle cx="486" cy="96" r="8"></circle>
+    <circle cx="418" cy="128" r="8"></circle>
+    <circle cx="452" cy="128" r="8"></circle>
+    <circle cx="486" cy="128" r="8"></circle>
+  </g>
+
+  <!-- Notification bell -->
+  <circle cx="490" cy="205" r="38" fill="#4a210d" stroke="#ff8a22" stroke-width="3"></circle>
+  <path d="M475 210 Q475 180 490 180 Q505 180 505 210
+           L514 220 H466 Z" fill="url(#orange)"></path>
+  <circle cx="490" cy="225" r="5" fill="#ffb347"></circle>
+  <path d="M520 170 l12 -12 M527 190 l15 -3" stroke="#ff9b35" stroke-width="4" stroke-linecap="round"></path>
+
+  <!-- Plant -->
+  <path d="M75 330 Q55 270 85 220" fill="none" stroke="#c76b22" stroke-width="7"></path>
+  <g fill="#d88a35">
+    <ellipse cx="60" cy="260" rx="30" ry="13" transform="rotate(30 60 260)"></ellipse>
+    <ellipse cx="105" cy="235" rx="30" ry="13" transform="rotate(-35 105 235)"></ellipse>
+    <ellipse cx="68" cy="215" rx="27" ry="12" transform="rotate(30 68 215)"></ellipse>
+  </g>
+  <path d="M42 330 H110 L100 385 H52 Z" fill="url(#orange)"></path>
+
+  <!-- Coffee mug -->
+  <rect x="28" y="375" width="90" height="50" rx="12" fill="url(#orange)"></rect>
+  <path d="M118 385 Q155 380 140 412 H118" fill="none" stroke="#ff9b35" stroke-width="9"></path>
+  <path d="M55 365 Q42 345 58 335" stroke="#d7a18a" stroke-width="4" fill="none" opacity=".7"></path>
+  <path d="M78 365 Q65 345 82 330" stroke="#d7a18a" stroke-width="4" fill="none" opacity=".7"></path>
+
+  <!-- Floating rocket -->
+  <g transform="translate(75 35) rotate(-30)">
+    <path d="M0 35 Q0 0 25 -15 Q50 0 50 35
+             L42 55 H8 Z" fill="url(#orange)" stroke="#ffc16b" stroke-width="3"></path>
+    <circle cx="25" cy="20" r="9" fill="#25140e" stroke="#fff0d5" stroke-width="3"></circle>
+    <path d="M8 45 L-5 60 L10 57 M42 45 L55 60 L40 57" fill="#ff8a22"></path>
+    <path d="M18 55 L25 85 L32 55" fill="#ffb347"></path>
+  </g>
+</svg>

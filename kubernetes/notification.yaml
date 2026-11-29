@@ -1,0 +1,50 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: notification
+  namespace: taskflow
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: notification
+  template:
+    metadata:
+      labels:
+        app: notification
+    spec:
+      containers:
+        - name: notification
+          image: taskflow-notification-service:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8002
+          env:
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: taskflow-secrets
+                  key: postgres-password
+            - name: DATABASE_URL
+              value: "postgresql+psycopg://taskflow_user:$(POSTGRES_PASSWORD)@postgres:5432/taskflow_db"
+            - name: JWT_SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: taskflow-jwt
+                  key: jwt-secret-key
+            - name: JWT_ALGORITHM
+              value: "HS256"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: notification
+  namespace: taskflow
+spec:
+  selector:
+    app: notification
+  ports:
+    - port: 8002
+      targetPort: 8002
+  type: ClusterIP
